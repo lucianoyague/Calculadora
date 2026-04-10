@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadora — Luciano Yague</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne+Mono&family=Syne:wght@400;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="bg-grid"></div>
+
+  <main class="wrapper">
+
+    <div class="calc-card">
+
+      <!-- Header -->
+      <div class="calc-header">
+        <span class="calc-brand">CALC<span class="dot">.</span></span>
+        <span class="calc-author">by Luciano Yague</span>
+      </div>
+
+      <!-- Display -->
+      <div class="display">
+        <div class="display-expression" id="expression">&nbsp;</div>
+        <div class="display-value" id="display">0</div>
+      </div>
+
+      <!-- Botones -->
+      <div class="buttons">
+
+        <!-- Fila 1 -->
+        <button class="btn btn-func" data-action="clear">AC</button>
+        <button class="btn btn-func" data-action="sign">+/−</button>
+        <button class="btn btn-func" data-action="percent">%</button>
+        <button class="btn btn-op"   data-action="operator" data-value="÷">÷</button>
+
+        <!-- Fila 2 -->
+        <button class="btn" data-action="number" data-value="7">7</button>
+        <button class="btn" data-action="number" data-value="8">8</button>
+        <button class="btn" data-action="number" data-value="9">9</button>
+        <button class="btn btn-op" data-action="operator" data-value="×">×</button>
+
+        <!-- Fila 3 -->
+        <button class="btn" data-action="number" data-value="4">4</button>
+        <button class="btn" data-action="number" data-value="5">5</button>
+        <button class="btn" data-action="number" data-value="6">6</button>
+        <button class="btn btn-op" data-action="operator" data-value="−">−</button>
+
+        <!-- Fila 4 -->
+        <button class="btn" data-action="number" data-value="1">1</button>
+        <button class="btn" data-action="number" data-value="2">2</button>
+        <button class="btn" data-action="number" data-value="3">3</button>
+        <button class="btn btn-op" data-action="operator" data-value="+">+</button>
+
+        <!-- Fila 5 -->
+        <button class="btn btn-zero" data-action="number" data-value="0">0</button>
+        <button class="btn" data-action="decimal">.</button>
+        <button class="btn btn-equals" data-action="equals">=</button>
+
+      </div>
+
+    </div>
+
+    <div class="calc-footer">
+      <a href="https://github.com/lucianoyague/calculadora" target="_blank">Ver en GitHub →</a>
+    </div>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
