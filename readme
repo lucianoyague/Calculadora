@@ -1,8 +1,8 @@
-# 🧮 Calculadora
+🧮 Calculadora
 
 Calculadora web construida con **HTML · CSS · JavaScript** vanilla como práctica de manipulación del DOM, manejo de eventos y lógica de estado.
 
-## 🚀 Demo
+🚀 Demo
 
 > [lucianoyague.github.io/calculadora](https://lucianoyague.github.io/calculadora)
 
@@ -18,7 +18,7 @@ calculadora/
 └── README.md
 ```
 
-## ✨ Funcionalidades
+## Funcionalidades
 
 - ✅ Operaciones: suma, resta, multiplicación, división
 - ✅ Porcentaje y cambio de signo
@@ -29,20 +29,8 @@ calculadora/
 - ✅ Animaciones en botones y resultado
 - ✅ Responsive
 
-## ⌨️ Atajos de teclado
 
-| Tecla | Acción |
-|-------|--------|
-| `0-9` | Números |
-| `+ - * /` | Operadores |
-| `Enter` o `=` | Igual |
-| `Escape` | Limpiar |
-| `.` o `,` | Decimal |
-| `%` | Porcentaje |
-
----
-
-## 💡 Qué practiqué
+# Practiqué
 
 - Manipulación del **DOM** con `getElementById` y `querySelectorAll`
 - **Eventos** con `addEventListener` (click y keydown)
